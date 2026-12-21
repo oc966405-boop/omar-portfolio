@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Ceesay | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Omar Ceesay, a full stack Developer working with TypeScript, React, Node.js, Python and cloud tooling.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- HEADER: Flexbox navigation -->
+  <header class="site-header" id="top">
+    <a class="site-header__logo" href="#top">Omar Ceesay</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. INTRO: Grid, text + portrait -->
+    <section class="hero" id="about">
+      <div class="hero__text">
+        <p class="hero__role">Full stack developer</p>
+        <h1 class="hero__title">I build web products from the interface to the database.</h1>
+        <p class="hero__lead">
+          I'm Omar Ceesay, a full stack developer. I work across modern frontend
+          frameworks, backend services, APIs and cloud deployment, and I care
+          about secure, tested, maintainable code.
+        </p>
+        <div class="button-group">
+          <a class="button button--primary" href="#contact">Contact me</a>
+          <a class="button button--secondary" href="#projects">See my projects</a>
+        </div>
+      </div>
+      <div class="hero__frame">
+        <img class="hero__portrait" src="images/omar.jpg" width="896" height="1195"
+             alt="Portrait of Omar Ceesay in a navy blazer and light blue shirt">
+      </div>
+    </section>
+
+    <!-- AT A GLANCE: Grid, three facts from this page -->
+    <ul class="facts" aria-label="At a glance">
+      <li class="fact">
+        <span class="fact__number">5</span>
+        <span class="fact__label">years studying computer science</span>
+      </li>
+      <li class="fact">
+        <span class="fact__number">3</span>
+        <span class="fact__label">featured projects</span>
+      </li>
+      <li class="fact">
+        <span class="fact__number">6</span>
+        <span class="fact__label">skill areas</span>
+      </li>
+    </ul>
+
+    <!-- 2. SKILLS: Grid rows (label + tags), Flexbox for the tags -->
+    <section class="section" id="skills">
+      <h2 class="section__title">Skills</h2>
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Frontend</h3>
+          <ul class="tag-list">
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Next.js</li>
+            <li>Vue</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Responsive UI</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Backend and runtimes</h3>
+          <ul class="tag-list">
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>Backend architecture</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">APIs</h3>
+          <ul class="tag-list">
+            <li>REST</li>
+            <li>GraphQL</li>
+            <li>API design</li>
+            <li>Integration</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Data</h3>
+          <ul class="tag-list">
+            <li>PostgreSQL</li>
+            <li>NoSQL</li>
+            <li>Data modeling</li>
+            <li>Query optimization</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Security and AI</h3>
+          <ul class="tag-list">
+            <li>Authentication</li>
+            <li>Web security</li>
+            <li>AI integration</li>
+            <li>Engineering judgment</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Quality and delivery</h3>
+          <ul class="tag-list">
+            <li>Testing</li>
+            <li>Root-cause debugging</li>
+            <li>Git and team workflows</li>
+            <li>Cloud deployment</li>
+            <li>Containers</li>
+            <li>CI/CD</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. PROJECTS: auto-fit Grid, Flexbox inside each card -->
+    <section class="section" id="projects">
+      <h2 class="section__title">Projects</h2>
+      <div class="project-grid">
+
+        <!-- FILL IN: replace each placeholder with a real project, image and link -->
+        <article class="project-card">
+          <div class="project-card__image" role="img" aria-label="Placeholder for project 1 screenshot"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">GamRent</h3>
+            <p class="project-card__text"> A rental finder in the Gambia. Landlords post rooms and apartments with photos, 
+              a price and a map pin, and renters search, filter, browse the map and send the landlord an inquiry. It gives 
+              renters one place to find and contact landlords, and an admin can remove fake or bad listings to keep the 
+              site trustworthy.</p>
+            <p class="project-card__stack">Tech stack: React with Vite, Tailwind CSS, React Router, 
+              and Leaflet (react-leaflet) for maps, Node.js with Express, JWT for login tokens, bcrypt for password hashing, 
+              multer for photo uploads, MongoDB on Atlas (free M0 cluster) for database, Postman for API, Netlify for hosting</p>
+            <a class="button button--primary" href="#" aria-label="View project: GamRent">View project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__image" role="img" aria-label="Placeholder for project 2 screenshot"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Secure Document Vault</h3>
+            <p class="project-card__text">Encrypted file-storage app focused on access control and sessions. 
+              It lets users upload, organize, and share sensitive files using encrypted storage, expiring links, 
+              and granular access permissions. It solves the risk of unauthorized data leaks and unmonitored file sharing 
+              by enforcing strict access boundaries, session revocation, and download audit logs.</p>
+            <p class="project-card__stack">Tech stack: Next.js (TypeScript), Node.js/Express, PostgreSQL, 
+              Redis (for active session management and rate limiting), AWS S3(for object storage with signed URLs), 
+              and WebAuthn/Better Auth (for passkeys and RBAC). </p>
+            <a class="button button--primary" href="https://github.com/oc966405-boop" target="_blank" rel="noopener" aria-label="View project: Secure Document Vault">View project</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__image" role="img" aria-label="Placeholder for project 3 screenshot"></div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Multi-vendor Marketplace</h3>
+            <p class="project-card__text">Online platform like Amazon or Etsy, where multiple independent sellers list and 
+              sell their products to buyers through a single shared storefront. It connects independent sellers with buyers 
+              on a single platform that handles product listings, shopping carts, split payouts, and order tracking. 
+              It solves the engineering challenges of inventory overselling during concurrent checkouts and unreliable 
+              payment states by using database locking and idempotent webhook processing.</p>
+            <p class="project-card__stack">Tech stack: React and Next.js (TypeScript), Node.js, 
+              PostgreSQL (for ACID transactions and row-level locking), BullMQ(for background email and receipt jobs), 
+              Lemon Squeezy/Paddle webhooks (for payment and payout flows). </p>
+            <a class="button button--primary" href="https://github.com/oc966405-boop" target="_blank" rel="noopener" aria-label="View project: Multi-vendor MarketPlace">View project</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4. EDUCATION -->
+    <section class="section" id="education">
+      <h2 class="section__title">Education</h2>
+      <ul class="education-list">
+        <li class="education-item">
+          <h3 class="education-item__title">Bsc Computer Science</h3>
+          <p class="education-item__meta">University of the Gambia, 5 years</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section class="section section--contact" id="contact">
+      <h2 class="section__title">Contact</h2>
+      <p class="section__intro">Open to work and collaboration. Send me a message.</p>
+      <div class="button-group">
+        <a class="button button--primary" href="mailto:your-oc966405@gmail.com">Email</a>
+        <a class="button button--secondary" href="https://github.com/oc966405-boop">GitHub</a>
+        <a class="button button--secondary" href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Omar Ceesay</p>
+  </footer>
+</body>
+</html>
